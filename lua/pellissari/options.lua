@@ -40,6 +40,9 @@ vim.opt.inccommand = 'split'
 vim.opt.updatetime = 250
 vim.opt.timeoutlen = 300
 
+-- Show completion suggestions without selecting or inserting one automatically.
+vim.opt.completeopt = { 'menu', 'menuone', 'noselect', 'popup' }
+
 -- Window placement
 vim.opt.splitright = true
 vim.opt.splitbelow = true
